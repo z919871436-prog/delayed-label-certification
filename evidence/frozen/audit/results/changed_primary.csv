@@ -1,0 +1,5 @@
+cut,model,rows,joint_changes,diff,opposite,unseen,joint_delta
+B,HGB,216,97,39,20,91,-46.57407
+B,MLP,216,109,42,23,96,23.03241
+Q,HGB,216,134,38,19,129,-24.00463
+Q,MLP,216,155,28,21,143,12.4537

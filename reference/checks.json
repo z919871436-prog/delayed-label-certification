@@ -1,0 +1,13 @@
+{
+  "nested_prefix_states": 162,
+  "matched_windows": 2592,
+  "interval_cases": 584,
+  "parts": 2336,
+  "interval_rows": 548320,
+  "negative_witness_bound": 4,
+  "nonnegative_witness": 24,
+  "verified_ties": 2,
+  "minimum_projected_endpoint_distance": 1.4731931431973802e-06,
+  "minimum_distance_in_minus_one": 2.6306640356470227e-05,
+  "max_fitted_gradient": 1.7436297697073943e-09
+}

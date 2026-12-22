@@ -1,0 +1,17 @@
+slice,budget,definition,N,touch,cheap,exact,extra,extra_saved,excluded_saved,greedy_certified
+main,1,original,290,4,137,137,0,0,111,64
+main,1,strict,286,0,133,133,0,0,111,64
+main,2,original,290,4,35,54,19,19,47,120
+main,2,strict,286,0,31,50,19,19,47,120
+main,4,original,290,4,4,4,0,0,0,182
+main,4,strict,286,0,0,0,0,0,0,182
+main,8,original,290,4,4,4,0,0,0,194
+main,8,strict,286,0,0,0,0,0,0,194
+pooled,1,original,5204,72,2478,2478,0,0,1323,1434
+pooled,1,strict,5132,0,2406,2406,0,0,1323,1434
+pooled,2,original,5204,72,690,1068,378,171,437,2254
+pooled,2,strict,5132,0,618,996,378,171,437,2254
+pooled,4,original,5204,72,77,175,98,26,28,3069
+pooled,4,strict,5132,0,5,103,98,26,28,3069
+pooled,8,original,5204,72,72,72,0,0,0,3257
+pooled,8,strict,5132,0,0,0,0,0,0,3257

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "cases": {
+    "appl": 6912,
+    "tet": 6912,
+    "elec": 6912,
+    "bank": 6912,
+    "air": 6912,
+    "co2": 6912
+  },
+  "rows": 41472,
+  "fields": [
+    "hold",
+    "U2",
+    "phi_M",
+    "phi_F",
+    "pos_M",
+    "pos_F"
+  ],
+  "cases_sha256": "149f10bd2123ac9ca3ed8bb604c7b72cd001806c5f14b009f549fdf9dc2b3fc4"
+}

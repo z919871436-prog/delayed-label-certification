@@ -1,0 +1,622 @@
+{
+  "all_weak": [
+    4659,
+    60
+  ],
+  "arithmetic": {
+    "foregone_stops": 85,
+    "frontier_checks": 3000,
+    "interval_checks": 12000,
+    "lp_above_integer_optimum": 24,
+    "lp_checks": 201,
+    "lp_loose_after_floor": 4,
+    "order_checks": 9000,
+    "rectangle_checks": 3000,
+    "safe_stop_checks": 14271
+  },
+  "audit": {
+    "B_0": {
+      "pass_gain": 0,
+      "screen": 290,
+      "screen_gain": 194,
+      "undec": 290
+    },
+    "B_1": {
+      "pass_gain": 64,
+      "screen": 137,
+      "screen_gain": 111,
+      "undec": 290
+    },
+    "B_2": {
+      "pass_gain": 120,
+      "screen": 54,
+      "screen_gain": 47,
+      "undec": 290
+    },
+    "B_3": {
+      "pass_gain": 161,
+      "screen": 13,
+      "screen_gain": 8,
+      "undec": 290
+    },
+    "B_4": {
+      "pass_gain": 182,
+      "screen": 4,
+      "screen_gain": 0,
+      "undec": 290
+    },
+    "B_5": {
+      "pass_gain": 192,
+      "screen": 4,
+      "screen_gain": 0,
+      "undec": 290
+    },
+    "B_6": {
+      "pass_gain": 194,
+      "screen": 4,
+      "screen_gain": 0,
+      "undec": 290
+    },
+    "B_7": {
+      "pass_gain": 194,
+      "screen": 4,
+      "screen_gain": 0,
+      "undec": 290
+    },
+    "B_8": {
+      "pass_gain": 194,
+      "screen": 4,
+      "screen_gain": 0,
+      "undec": 290
+    },
+    "Q_0": {
+      "pass_gain": 0,
+      "screen": 320,
+      "screen_gain": 202,
+      "undec": 320
+    },
+    "Q_1": {
+      "pass_gain": 93,
+      "screen": 167,
+      "screen_gain": 83,
+      "undec": 320
+    },
+    "Q_2": {
+      "pass_gain": 134,
+      "screen": 103,
+      "screen_gain": 44,
+      "undec": 320
+    },
+    "Q_3": {
+      "pass_gain": 156,
+      "screen": 51,
+      "screen_gain": 18,
+      "undec": 320
+    },
+    "Q_4": {
+      "pass_gain": 186,
+      "screen": 15,
+      "screen_gain": 1,
+      "undec": 320
+    },
+    "Q_5": {
+      "pass_gain": 201,
+      "screen": 7,
+      "screen_gain": 0,
+      "undec": 320
+    },
+    "Q_6": {
+      "pass_gain": 201,
+      "screen": 3,
+      "screen_gain": 0,
+      "undec": 320
+    },
+    "Q_7": {
+      "pass_gain": 202,
+      "screen": 3,
+      "screen_gain": 0,
+      "undec": 320
+    },
+    "Q_8": {
+      "pass_gain": 202,
+      "screen": 3,
+      "screen_gain": 0,
+      "undec": 320
+    },
+    "all_0": {
+      "pass_gain": 0,
+      "screen": 5204,
+      "screen_gain": 3257,
+      "undec": 5204
+    },
+    "all_1": {
+      "pass_gain": 1434,
+      "screen": 2478,
+      "screen_gain": 1323,
+      "undec": 5204
+    },
+    "all_2": {
+      "pass_gain": 2254,
+      "screen": 1068,
+      "screen_gain": 437,
+      "undec": 5204
+    },
+    "all_3": {
+      "pass_gain": 2767,
+      "screen": 432,
+      "screen_gain": 142,
+      "undec": 5204
+    },
+    "all_4": {
+      "pass_gain": 3069,
+      "screen": 175,
+      "screen_gain": 28,
+      "undec": 5204
+    },
+    "all_5": {
+      "pass_gain": 3208,
+      "screen": 100,
+      "screen_gain": 8,
+      "undec": 5204
+    },
+    "all_6": {
+      "pass_gain": 3251,
+      "screen": 72,
+      "screen_gain": 0,
+      "undec": 5204
+    },
+    "all_7": {
+      "pass_gain": 3257,
+      "screen": 72,
+      "screen_gain": 0,
+      "undec": 5204
+    },
+    "all_8": {
+      "pass_gain": 3257,
+      "screen": 72,
+      "screen_gain": 0,
+      "undec": 5204
+    }
+  },
+  "different_predictors": [
+    864,
+    83
+  ],
+  "events": [
+    {
+      "added": 67,
+      "before": 32,
+      "better": 329,
+      "cap": "150",
+      "cut": "B",
+      "end": 135,
+      "evidence": 267,
+      "foregone": 13,
+      "held": 81,
+      "lost": 5,
+      "mean_width_change": 49.050925925925924,
+      "rate": "50",
+      "reverse": 75,
+      "rise": 160,
+      "task_reversals": {
+        "air": 26,
+        "appl": 11,
+        "bank": 9,
+        "co2": 2,
+        "elec": 26,
+        "tet": 1
+      },
+      "wider": 227,
+      "width_action": 89.72222222222223,
+      "width_evidence": -40.6712962962963
+    },
+    {
+      "added": 28,
+      "before": 29,
+      "better": 305,
+      "cap": "150",
+      "cut": "Q",
+      "end": 103,
+      "evidence": 345,
+      "foregone": 33,
+      "held": 108,
+      "lost": 6,
+      "mean_width_change": 31.087962962962962,
+      "rate": "50",
+      "reverse": 99,
+      "rise": 196,
+      "task_reversals": {
+        "air": 9,
+        "appl": 10,
+        "bank": 28,
+        "co2": 17,
+        "elec": 27,
+        "tet": 8
+      },
+      "wider": 246,
+      "width_action": 118.50308641975309,
+      "width_evidence": -87.41512345679013
+    },
+    {
+      "added": 43,
+      "before": 135,
+      "better": 374,
+      "cap": "150",
+      "cut": "B",
+      "end": 226,
+      "evidence": 346,
+      "foregone": 15,
+      "held": 198,
+      "lost": 5,
+      "mean_width_change": -49.15895061728395,
+      "rate": "75",
+      "reverse": 24,
+      "rise": 79,
+      "task_reversals": {
+        "air": 9,
+        "appl": 5,
+        "bank": 1,
+        "co2": 1,
+        "elec": 7,
+        "tet": 1
+      },
+      "wider": 107,
+      "width_action": 33.25617283950617,
+      "width_evidence": -82.41512345679013
+    },
+    {
+      "added": 25,
+      "before": 103,
+      "better": 316,
+      "cap": "150",
+      "cut": "Q",
+      "end": 202,
+      "evidence": 389,
+      "foregone": 20,
+      "held": 197,
+      "lost": 7,
+      "mean_width_change": -111.31944444444444,
+      "rate": "75",
+      "reverse": 52,
+      "rise": 118,
+      "task_reversals": {
+        "air": 10,
+        "appl": 11,
+        "bank": 10,
+        "co2": 4,
+        "elec": 13,
+        "tet": 4
+      },
+      "wider": 84,
+      "width_action": 29.891975308641975,
+      "width_evidence": -141.21141975308643
+    },
+    {
+      "added": 64,
+      "before": 27,
+      "better": 313,
+      "cap": "600",
+      "cut": "B",
+      "end": 126,
+      "evidence": 265,
+      "foregone": 6,
+      "held": 68,
+      "lost": 2,
+      "mean_width_change": 41.08024691358025,
+      "rate": "50",
+      "reverse": 75,
+      "rise": 160,
+      "task_reversals": {
+        "air": 28,
+        "appl": 12,
+        "bank": 9,
+        "co2": 2,
+        "elec": 23,
+        "tet": 1
+      },
+      "wider": 224,
+      "width_action": 86.37345679012346,
+      "width_evidence": -45.29320987654321
+    },
+    {
+      "added": 31,
+      "before": 26,
+      "better": 313,
+      "cap": "600",
+      "cut": "Q",
+      "end": 102,
+      "evidence": 343,
+      "foregone": 29,
+      "held": 100,
+      "lost": 7,
+      "mean_width_change": 33.132716049382715,
+      "rate": "50",
+      "reverse": 103,
+      "rise": 193,
+      "task_reversals": {
+        "air": 9,
+        "appl": 10,
+        "bank": 29,
+        "co2": 17,
+        "elec": 30,
+        "tet": 8
+      },
+      "wider": 246,
+      "width_action": 119.18981481481481,
+      "width_evidence": -86.0570987654321
+    },
+    {
+      "added": 39,
+      "before": 126,
+      "better": 358,
+      "cap": "600",
+      "cut": "B",
+      "end": 211,
+      "evidence": 339,
+      "foregone": 14,
+      "held": 186,
+      "lost": 4,
+      "mean_width_change": -51.867283950617285,
+      "rate": "75",
+      "reverse": 30,
+      "rise": 86,
+      "task_reversals": {
+        "air": 12,
+        "appl": 8,
+        "bank": 1,
+        "co2": 1,
+        "elec": 7,
+        "tet": 1
+      },
+      "wider": 105,
+      "width_action": 32.81635802469136,
+      "width_evidence": -84.68364197530865
+    },
+    {
+      "added": 24,
+      "before": 102,
+      "better": 315,
+      "cap": "600",
+      "cut": "Q",
+      "end": 201,
+      "evidence": 389,
+      "foregone": 22,
+      "held": 199,
+      "lost": 8,
+      "mean_width_change": -109.96913580246914,
+      "rate": "75",
+      "reverse": 51,
+      "rise": 115,
+      "task_reversals": {
+        "air": 11,
+        "appl": 9,
+        "bank": 10,
+        "co2": 4,
+        "elec": 13,
+        "tet": 4
+      },
+      "wider": 79,
+      "width_action": 30.462962962962962,
+      "width_evidence": -140.4320987654321
+    }
+  ],
+  "fixed_transitions": 82944,
+  "illustrations": [
+    {
+      "U1": "-122",
+      "U2": "32",
+      "delta1": "-270",
+      "delta2": "-287",
+      "hold": "-140",
+      "model": "MLP",
+      "n001": "0",
+      "n110": "185",
+      "task": "tet",
+      "upper_hidden": "185",
+      "upper_info": "-18",
+      "upper_seen": "-13",
+      "version": "150",
+      "window": "6"
+    },
+    {
+      "U1": "-6",
+      "U2": "13",
+      "delta1": "-13",
+      "delta2": "-16",
+      "hold": "-13",
+      "model": "HGB",
+      "n001": "6",
+      "n110": "0",
+      "task": "elec",
+      "upper_hidden": "24",
+      "upper_info": "-7",
+      "upper_seen": "2",
+      "version": "150",
+      "window": "4"
+    },
+    {
+      "U1": "-122",
+      "U2": "32",
+      "delta1": "-270",
+      "delta2": "-287",
+      "hold": "-140",
+      "model": "MLP",
+      "n001": "0",
+      "n110": "185",
+      "task": "tet",
+      "upper_hidden": "185",
+      "upper_info": "-18",
+      "upper_seen": "-13",
+      "version": "600",
+      "window": "6"
+    },
+    {
+      "U1": "-6",
+      "U2": "13",
+      "delta1": "-13",
+      "delta2": "-16",
+      "hold": "-13",
+      "model": "HGB",
+      "n001": "6",
+      "n110": "0",
+      "task": "elec",
+      "upper_hidden": "24",
+      "upper_info": "-7",
+      "upper_seen": "2",
+      "version": "600",
+      "window": "4"
+    }
+  ],
+  "order": [
+    31104,
+    86,
+    15,
+    2
+  ],
+  "regions": {
+    "150_fitted_1e-3": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 310,
+        "held": 584,
+        "retained": 503,
+        "scenarios": 2592,
+        "signed": 371
+      },
+      "task_gains": {
+        "air": 24,
+        "appl": 18,
+        "bank": 13,
+        "co2": 5,
+        "elec": 24,
+        "tet": 26
+      }
+    },
+    "150_fitted_1e-4": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 381,
+        "held": 584,
+        "retained": 503,
+        "scenarios": 2592,
+        "signed": 486
+      },
+      "task_gains": {
+        "air": 7,
+        "appl": 2,
+        "bank": 5,
+        "co2": 0,
+        "elec": 16,
+        "tet": 5
+      }
+    },
+    "150_fitted_base": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 399,
+        "held": 584,
+        "retained": 503,
+        "scenarios": 2592,
+        "signed": 503
+      },
+      "task_gains": {
+        "air": 0,
+        "appl": 0,
+        "bank": 0,
+        "co2": 0,
+        "elec": 1,
+        "tet": 0
+      }
+    },
+    "150_newton_base": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 377,
+        "held": 584,
+        "retained": 503,
+        "scenarios": 2592,
+        "signed": 475
+      },
+      "task_gains": {
+        "air": 1,
+        "appl": 8,
+        "bank": 9,
+        "co2": 12,
+        "elec": 14,
+        "tet": 16
+      }
+    },
+    "600_fitted_1e-3": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 298,
+        "held": 553,
+        "retained": 482,
+        "scenarios": 2592,
+        "signed": 361
+      },
+      "task_gains": {
+        "air": 27,
+        "appl": 19,
+        "bank": 13,
+        "co2": 5,
+        "elec": 25,
+        "tet": 26
+      }
+    },
+    "600_fitted_1e-4": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 374,
+        "held": 553,
+        "retained": 482,
+        "scenarios": 2592,
+        "signed": 472
+      },
+      "task_gains": {
+        "air": 5,
+        "appl": 4,
+        "bank": 5,
+        "co2": 0,
+        "elec": 13,
+        "tet": 5
+      }
+    },
+    "600_fitted_base": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 385,
+        "held": 553,
+        "retained": 482,
+        "scenarios": 2592,
+        "signed": 482
+      },
+      "task_gains": {
+        "air": 0,
+        "appl": 0,
+        "bank": 0,
+        "co2": 0,
+        "elec": 1,
+        "tet": 0
+      }
+    },
+    "600_newton_base": {
+      "ellipsoid": {
+        "false": 0,
+        "harm": 363,
+        "held": 553,
+        "retained": 482,
+        "scenarios": 2592,
+        "signed": 455
+      },
+      "task_gains": {
+        "air": 1,
+        "appl": 2,
+        "bank": 9,
+        "co2": 12,
+        "elec": 11,
+        "tet": 16
+      }
+    }
+  }
+}

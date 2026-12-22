@@ -1,0 +1,2 @@
+# Preserve the exact bytes verified by run.py on every platform.
+* -text

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated manuscript if you use this work."
+type: software
+license: MIT
+repository-code: "https://github.com/z919871436-prog/delayed-label-certification"
+title: "Reproduction code for “When Can Delayed Labels Certify Lower Loss in Selective Prediction?”"
+authors:
+  - family-names: "Zhao"
+    given-names: "Gezhi"
+    affiliation: "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
+  - family-names: "Tan"
+    given-names: "Yi-Fei"
+    affiliation: "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
+  - family-names: "Abdul Karim"
+    given-names: "Hezerul Bin"
+    affiliation: "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
+  - family-names: "Chia"
+    given-names: "Ching King"
+    affiliation: "IT Unit, Telekom Malaysia Innovation Center, Cyberjaya, Malaysia"
+keywords:
+  - selective prediction
+  - delayed labels
+  - partial identification
+  - auditing
+  - refitting
+  - reproducibility

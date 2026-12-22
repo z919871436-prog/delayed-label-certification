@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "unique_schedules_windows_thresholds": 3456,
+  "segments": 6912,
+  "scored_row_instances_without_threshold_duplication": 1519872,
+  "cases": 62208,
+  "unique_cases": 41472,
+  "previous_rows_matched": 6912,
+  "previous_fields_per_row": 6,
+  "fit_max_gradient": 1.789757283951635e-09,
+  "fit_median_gradient": 3.6769473810841116e-13,
+  "witness_fails": 0,
+  "signed_below_U2": 0,
+  "fitted_ball_shift_U_different": 0,
+  "projections_nested": true,
+  "increasing_epsilon_nested": true,
+  "nominal_epsilon": 2.2360679774997895e-06,
+  "m": 0.02
+}

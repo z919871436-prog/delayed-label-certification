@@ -1,0 +1,5 @@
+start,end,threshold,cases,evidence,resolved,unresolved,net
+25,50,Cost,648,-18761,-22769,14490,-27040
+25,50,Quantile,648,-36726,-8362,30127,-14961
+50,75,Cost,648,-35627,-15297,5591,-45333
+50,75,Quantile,648,-52092,-3987,7204,-48875

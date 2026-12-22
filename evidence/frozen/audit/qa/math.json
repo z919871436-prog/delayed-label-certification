@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "checks": {
+    "interval_checks": 12000,
+    "order_checks": 9000,
+    "frontier_checks": 3000,
+    "rectangle_checks": 3000,
+    "lp_checks": 201,
+    "lp_above_integer_optimum": 24,
+    "lp_loose_after_floor": 4,
+    "safe_stop_checks": 14271,
+    "foregone_stops": 85
+  },
+  "quota": {
+    "states": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "expectation": "1/2",
+    "marginal_ipw": "0",
+    "fixed_contrast_1_ipw": "1"
+  },
+  "independent": {
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "expectation": "1/2",
+    "marginal_ipw": "1/2",
+    "fixed_contrast_1_ipw": "1"
+  },
+  "lp_gap_example": [
+    0,
+    2,
+    5,
+    "6"
+  ]
+}
