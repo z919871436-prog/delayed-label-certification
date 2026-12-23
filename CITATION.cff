@@ -4,18 +4,26 @@ type: software
 license: MIT
 repository-code: "https://github.com/z919871436-prog/delayed-label-certification"
 title: "Reproduction code for “When Can Delayed Labels Certify Lower Loss in Selective Prediction?”"
+version: "v1.0.0"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25541702"
+url: "https://github.com/z919871436-prog/delayed-label-certification/releases/tag/v1.0.0"
 authors:
   - family-names: "Zhao"
     given-names: "Gezhi"
+    orcid: "https://orcid.org/0009-0000-2306-9914"
     affiliation: "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
   - family-names: "Tan"
     given-names: "Yi-Fei"
+    orcid: "https://orcid.org/0000-0002-9030-1434"
     affiliation: "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
   - family-names: "Abdul Karim"
     given-names: "Hezerul Bin"
+    orcid: "https://orcid.org/0000-0002-7613-4596"
     affiliation: "Faculty of Artificial Intelligence and Engineering, Multimedia University, Cyberjaya, Malaysia"
   - family-names: "Chia"
     given-names: "Ching King"
+    orcid: "https://orcid.org/0009-0007-4477-5288"
     affiliation: "IT Unit, Telekom Malaysia Innovation Center, Cyberjaya, Malaysia"
 keywords:
   - selective prediction

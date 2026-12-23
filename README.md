@@ -1,5 +1,7 @@
 # When Can Delayed Labels Certify Lower Loss in Selective Prediction?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25541702.svg)](https://doi.org/10.5281/zenodo.25541702)
+
 This repository accompanies the manuscript by Gezhi Zhao, Yi-Fei Tan, Hezerul Bin Abdul Karim and Ching King Chia. It studies whether two rules that use the same predictor have different total losses when only some outcomes are known. A strictly negative worst-case difference proves a saving.
 
 ## Start with the archived results
@@ -38,6 +40,12 @@ Run a rebuild in a working copy. It replaces generated outputs there. The worker
 At the cost threshold and 50% random return, the audit certified 135 of 329 realized savings. For 25% to 50%, disclosure reduced the original bound in 267 comparisons. Refitting raised it above the starting value in 75 of those comparisons. Two of the 75 lost a starting certificate. The counts describe repeated replays of the same archives.
 
 In the primary tolerance check 584 cases held a certificate after disclosure. Among them 503 fitted rules kept it. At the Newton point the shifted ball, the scalar curvature bound and the full matrix certified 415, 424 and 475. Joint constraints certified four more. In 24 cases a parameter in the outer region gave a nonnegative bound. Such a parameter need not meet the gradient tolerance. Changing the center to the stored fit certified all 503 retentions. The tolerance comparison and the supplemental joint analysis have different scopes. See Appendix D for the arithmetic used in each.
+
+## Software citation
+
+Zhao, G., Tan, Y.-F., Abdul Karim, H. B., & Chia, C. K. (2026). *Reproduction code for "When Can Delayed Labels Certify Lower Loss in Selective Prediction?"* (v1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25541702](https://doi.org/10.5281/zenodo.25541702)
+
+Copyright (c) 2026 Gezhi Zhao. The software is distributed under the [MIT License](LICENSE).
 
 ## Distribution
 
